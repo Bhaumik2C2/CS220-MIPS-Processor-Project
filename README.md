@@ -1,6 +1,36 @@
 # CS220-MIPS-Processor
 
+## Provenance and maintenance
+
+This repository is a maintained derivative/import of
+[Darshan Sethia's original `CS220-MIPS-Processor` repository](https://github.com/darshan0309/CS220-MIPS-Processor).
+The imported Git history through commit
+[`b35826f`](https://github.com/darshan0309/CS220-MIPS-Processor/commit/b35826f5563b897d16a672a34a0664858c291278)
+is preserved unchanged and identifies [Darshan Sethia (`darshan0309`)](https://github.com/darshan0309)
+as the original author and contributor of the coursework, processor, and documentation.
+Subsequent commits in this repository are maintenance and verification work on that source;
+they do not replace the original attribution.
+
 [If you want to see the IITK-MIPS Processor, click here](./IITK-MIPS%20Processor)
+
+## Reproducible processor simulation
+
+The processor tests use [Icarus Verilog](https://steveicarus.github.io/iverilog/).
+Install `iverilog`, then run:
+
+```sh
+make test
+```
+
+This compiles and runs two standalone, self-checking simulations without
+modifying the original processor or its testbench. One verifies the original
+bubble-sort workload; the other characterizes selected legacy execution and
+reset behavior to detect unintended implementation changes. The
+characterization test documents current behavior and is not a claim of full
+MIPS ISA compliance.
+
+Generated simulation files are written to `build/`; use `make clean` to remove
+them. GitHub Actions runs the same command for every push and pull request.
 
 ## Assignment 1:
 - **Full Subtractor Architecture:**  
